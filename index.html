@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Para Ti Amor ❤️</title>
+
+<style>
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#1e1e2f,#ff4d6d);
+    font-family:Arial, sans-serif;
+    color:white;
+    text-align:center;
+}
+
+.carta{
+    background:rgba(0,0,0,0.5);
+    padding:40px;
+    border-radius:20px;
+    width:420px;
+    box-shadow:0 0 20px rgba(0,0,0,0.5);
+}
+
+h1{
+    margin-bottom:20px;
+}
+
+p{
+    font-size:18px;
+    line-height:1.6;
+}
+
+button{
+    margin-top:20px;
+    padding:12px 30px;
+    border:none;
+    border-radius:30px;
+    font-size:18px;
+    cursor:pointer;
+    background:white;
+    color:#ff4d6d;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.1);
+}
+
+#mensaje{
+    margin-top:20px;
+    font-size:20px;
+    font-weight:bold;
+}
+</style>
+</head>
+
+<body>
+
+<div class="carta">
+
+<h1>Amor ❤️</h1>
+
+<p>
+Sé que las cosas no han sido fáciles para nosotros...  
+Sé que hay personas que no quieren vernos juntos.  
+
+Pero también sé algo que no puedo negar:  
+mi corazón todavía te ama.  
+
+No importa la distancia, ni lo que digan los demás,  
+porque lo que vivimos fue real para mí.  
+
+Tal vez cometi errores, pero aún tengo la esperanza  
+de que podamos volver a intentarlo...  
+de una forma más fuerte, más madura y más verdadera.
+</p>
+
+<h2>¿Podemos volver a intentarlo? 💔❤️</h2>
+
+<button onclick="responder()">Sí, intentémoslo otra vez</button>
+
+<div id="mensaje"></div>
+
+</div>
+
+<script>
+function responder(){
+document.getElementById("mensaje").innerHTML =
+"Prometo cuidar tu corazón esta vez... porque para mí siempre serás mi Sol. ❤️";
+}
+</script>
+
+</body>
+</html>
